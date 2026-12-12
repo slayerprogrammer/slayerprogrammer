@@ -42,6 +42,11 @@ Designing scalable, maintainable software architectures and leading agile engine
 
 ### ✍️ Latest Medium Articles
 <!-- BLOG-POST-LIST:START -->
+- [Azure DevOps ve Azure Portal](https://tolgahanozturk.medium.com/azure-devops-ve-azure-portal-898fff9aca8d?source=rss-8344269547b------2)
+- [ASP.NET Core Inversion Of Control&lpar;IoC&rpar; / Dependency Injection Kavramları](https://medium.com/kocsistem/asp-net-core-inversion-of-control-ioc-dependency-injection-kavramlar%C4%B1-12c89540337f?source=rss-8344269547b------2)
+- [.Net 6 ile Microservices Serisi 10 + 1 &lpar;Auth User&rpar;](https://tolgahanozturk.medium.com/net-6-ile-microservices-serisi-10-1-auth-user-13c75f1fded8?source=rss-8344269547b------2)
+- [.Net 6 ile Microservices Serisi 10](https://tolgahanozturk.medium.com/net-6-ile-microservices-serisi-10-9efb0a3a23c6?source=rss-8344269547b------2)
+- [.Net Core ile Unit Test 7](https://tolgahanozturk.medium.com/net-core-ile-unit-test-7-258c57832127?source=rss-8344269547b------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
