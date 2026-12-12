@@ -26,17 +26,28 @@ Designing scalable, maintainable software architectures and leading agile engine
 
 | Category | Technologies & Ecosystem |
 | :--- | :--- |
-| **Backend (.NET)** | `C#` · `.NET Core` · `.NET MVC` · `Entity Framework Core` · `Dapper` · `MediatR` · `AutoMapper` · `FluentValidation` · `Serilog` · `SpecFlow` · `Swagger / OpenAPI` |
+| **Backend (.NET)** | `C#` · `.NET Core` · `.NET MVC` · `Entity Framework Core` · `Dapper` · `MediatR` · `AutoMapper` · `FluentValidation` · `Serilog` · `Swagger / OpenAPI` |
 | **Frontend (Angular & React)** | `TypeScript` · `JavaScript` · `Angular` · `RxJS` · `NgRx` · `Angular Material` · `React` · `Redux Toolkit` · `React Query` · `Axios` · `HTML5` · `CSS3 / SCSS` |
 | **Mobile** | `Flutter` · `Dart` |
-| **Data & Search** | `MSSQL` · `PostgreSQL` · `Elasticsearch` |
-| **Tools & Platforms** | `GitLab` · `VS Code` · `Postman` · `Heroku` |
+| **Data, Cache & Messaging** | `MSSQL` · `PostgreSQL` · `Elasticsearch` · `Redis` · `RabbitMQ` |
+| **Testing & Quality** | `SpecFlow (BDD)` · `xUnit` · `Moq` · `SonarQube` |
+| **DevOps & Tools** | `Docker` · `GitLab CI` · `VS Code` · `Postman` · `Heroku` |
 
 ---
 
-### 🚀 Featured Work & Writing
-- **Project:** Actively building and maintaining [**Sepetteyim**](https://github.com/Sepetteyim).
-- **Technical Writing:** Publishing articles on software architecture, .NET, and agile practices on [**Medium**](https://tolgahanozturk.medium.com/).
+### 🚀 Featured Work
+- [**Sepetteyim**](https://github.com/Sepetteyim) — Scalable e-commerce architecture built with modern .NET and frontend practices.
+
+---
+
+### ✍️ Latest Medium Articles
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+---
+
+### 📜 Certifications
+- **Professional Scrum Master™ (PSM I)**
 
 ---
 
